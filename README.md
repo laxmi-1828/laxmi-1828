@@ -1,4 +1,4 @@
-<a href="mailto:laxmimaurya2223@gmail.com">
+<a href="https://laxmi-1828.github.io/portfolio/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <img src="./assets/banner-light.svg" width="100%" alt="Laxmi Maurya, Full Stack Web Developer. PHP, Laravel, WordPress and Shopify. Based in Lucknow, India.">
@@ -7,7 +7,7 @@
 
 I build and maintain eCommerce stores, CMS sites and custom web applications, with 4+ years of professional experience. At Webcotec Technologies I've delivered 10+ sites and worked with clients in the UK, Dubai, Ireland and the Netherlands.
 
-[Email](mailto:laxmimaurya2223@gmail.com) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/laxmi-maurya-6251b21a0)
+[Portfolio](https://laxmi-1828.github.io/portfolio/) &nbsp;|&nbsp; [Portfolio](https://laxmi-1828.github.io/portfolio/) &nbsp;|&nbsp; [Email](mailto:laxmimaurya2223@gmail.com) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/laxmi-maurya-6251b21a0)
 
 ## Selected work
 
@@ -60,6 +60,14 @@ I build and maintain eCommerce stores, CMS sites and custom web applications, wi
 | **Shopify** | Liquid, custom sections, theme customisation |
 | **Payments** | Razorpay, Stripe |
 | **Performance and SEO** | Caching, lazy loading, image optimisation, on-page SEO |
+
+## Education
+
+**Bachelor of Technology (B.Tech)**
+
+## Education
+
+Bachelor of Technology (B.Tech)
 
 ## Code you can read
 
